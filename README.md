@@ -1,4 +1,4 @@
-# Hi there, I'm Kory, I go by Vex which started in middle school with my first World of Warcraft character and has stuck as an alias since.
+# Hi there, I'm Kory.
 
 **Software Engineering Student** focused on learning to build resilient full-stack web applications, cross-platform mobile tools, and optimized database architectures.
 
